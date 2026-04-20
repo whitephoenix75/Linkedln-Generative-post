@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-LinkedIn Pro | Free AI LinkedIn Post Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fab fa-linkedin"></i>
+                <span>AI-LinkedIn Pro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#generator">Generator</a></li>
+                <li><a href="#tips">Profile Tips</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Free AI LinkedIn Post Generator</h1>
+                <p>Generate professional LinkedIn posts in 30 seconds. No signup. No credit card. Just copy-paste magic.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span>10K+</span>
+                        <small>Posts Generated</small>
+                    </div>
+                    <div class="stat">
+                        <span>98%</span>
+                        <small>Engagement Boost</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Generator -->
+    <section id="generator" class="generator-section">
+        <div class="container">
+            <h2>Generate Your Post <span class="free-badge">FREE</span></h2>
+            <div class="generator-form">
+                <div class="input-group">
+                    <label>Your Profession</label>
+                    <input type="text" id="profession" placeholder="Software Engineer, Marketing Manager, etc." value="Software Developer">
+                </div>
+                <div class="input-group">
+                    <label>Topic/Idea</label>
+                    <input type="text" id="topic" placeholder="Recent project, industry trend, career tip" value="AI trends in 2024">
+                </div>
+                <div class="input-group">
+                    <label>Tone</label>
+                    <select id="tone">
+                        <option value="professional">Professional</option>
+                        <option value="casual">Casual</option>
+                        <option value="thought-leadership">Thought Leadership</option>
+                    </select>
+                </div>
+                <button class="generate-btn" onclick="generatePost()">
+                    <i class="fas fa-magic"></i> Generate Post
+                </button>
+            </div>
+            
+            <div id="post-result" class="post-result hidden">
+                <div class="post-actions">
+                    <button class="copy-btn" onclick="copyPost()">
+                        <i class="fas fa-copy"></i> Copy to Clipboard
+                    </button>
+                    <button class="share-btn" onclick="sharePost()">
+                        <i class="fas fa-share-alt"></i> Share
+                    </button>
+                </div>
+                <div id="generated-post" class="generated-post"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Tips -->
+    <section id="tips" class="tips-section">
+        <div class="container">
+            <h2>Free Profile Optimization Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <i class="fas fa-crown"></i>
+                    <h3>Headline Formula</h3>
+                    <p>"[Job Title] | [Key Result] | Helping [Audience] [Benefit]"</p>
+                    <div class="example">"Senior Developer | 10x Faster Apps | Helping startups scale"</div>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>About Section</h3>
+                    <p>3 paragraphs: Who you are → What you do → Call to action</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Skills Priority</h3>
+                    <p>Top 3 skills = your niche. Add 5-7 supporting skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Calendar -->
+    <section class="calendar-section">
+        <div class="container">
+            <h2>Your Free 7-Day Content Plan</h2>
+            <div class="calendar-grid">
+                <div class="calendar-day">
+                    <div class="day-number">Day 1</div>
+                    <strong>Industry Trend</strong>
+                    <p>Share latest news + your take</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 2</div>
+                    <strong>Personal Win</strong>
+                    <p>Share recent achievement</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 3</div>
+                    <strong>Question Post</strong>
+                    <p>Ask your network opinion</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 4</div>
+                    <strong>Tips & Tricks</strong>
+                    <p>Share 3 actionable tips</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 5</div>
+                    <strong>Client Story</strong>
+                    <p>Share success story</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 6</div>
+                    <strong>Weekend Poll</strong>
+                    <p>Fun industry question</p>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-number">Day 7</div>
+                    <strong>Reflection</strong>
+                    <p>What you learned this week</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="container">
+            <div class="footer-content">
+                <p><strong>AI-LinkedIn Pro</strong> - Free tool built for professionals. Generate unlimited posts. Built with ❤️ for the LinkedIn community.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
